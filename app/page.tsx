@@ -303,10 +303,10 @@ export default function Home() {
                     Example prompts:
                   </h4>
                   <ul className="text-xs text-purple-700 space-y-1">
-                    <li>• "Summarize in bullet points for executives"</li>
-                    <li>• "Highlight only action items and deadlines"</li>
-                    <li>• "Create a timeline of events discussed"</li>
-                    <li>• "Focus on decisions made and next steps"</li>
+                    <li>• &quot;Summarize in bullet points for executives&quot;</li>
+                    <li>• &quot;Highlight only action items and deadlines&quot;</li>
+                    <li>• &quot;Create a timeline of events discussed&quot;</li>
+                    <li>• &quot;Focus on decisions made and next steps&quot;</li>
                   </ul>
                 </div>
               </div>

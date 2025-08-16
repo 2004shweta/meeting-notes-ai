@@ -22,12 +22,7 @@
   --gray-900: #111827;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+/* Removed invalid @theme inline block. If you need theme variables, define them in :root or use CSS custom properties. */
 
 @media (prefers-color-scheme: dark) {
   :root {
